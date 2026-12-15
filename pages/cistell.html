@@ -10,7 +10,7 @@
   <header class="site-header">
     <div class="top-bar">
       <a href="../index.html" class="brand-logo"><span>Nexo</span>Phone</a>
-      <a href="cistell.html" class="cart-link">Cistell (3)</a>
+      <a href="cistell.html" class="cart-link">Cistell (0)</a>
     </div>
     <nav class="sub-nav" aria-label="Navegació principal">
       <a href="smartphones.html">Smartphones</a>
@@ -20,46 +20,18 @@
 
   <main class="main-container">
     <h1 class="page-title">El teu cistell</h1>
-    <p class="page-subtitle">Tens 3 productes al cistell.</p>
+    <p class="page-subtitle" id="cart-subtitle">No tens cap producte al cistell.</p>
 
     <div class="cart-layout">
-      <section class="cart-items" aria-label="Productes del cistell">
-        <article class="cart-item-card">
-          <div class="cart-item-thumb"></div>
-          <div class="cart-item-info">
-            <p class="cart-item-brand">Samsung</p>
-            <h2 class="cart-item-title">Galaxy S24 256 GB</h2>
-          </div>
-          <div class="cart-qty-box">1</div>
-          <div class="cart-item-price">849 €</div>
-        </article>
-
-        <article class="cart-item-card">
-          <div class="cart-item-thumb"></div>
-          <div class="cart-item-info">
-            <p class="cart-item-brand">Xiaomi</p>
-            <h2 class="cart-item-title">14T Pro 512 GB</h2>
-          </div>
-          <div class="cart-qty-box">1</div>
-          <div class="cart-item-price">649 €</div>
-        </article>
-
-        <article class="cart-item-card">
-          <div class="cart-item-thumb"></div>
-          <div class="cart-item-info">
-            <p class="cart-item-brand">Google</p>
-            <h2 class="cart-item-title">Pixel 9 128 GB</h2>
-          </div>
-          <div class="cart-qty-box">1</div>
-          <div class="cart-item-price">799 €</div>
-        </article>
+      <section class="cart-items" id="cart-items" aria-label="Productes del cistell">
+        <p class="page-subtitle">El teu cistell està buit.</p>
       </section>
 
-      <aside class="summary-card">
+      <aside class="summary-card" id="cart-summary" style="display: none;">
         <h2 class="summary-title">Resum de la comanda</h2>
         <div class="summary-row">
           <span>Subtotal</span>
-          <span>2297 €</span>
+          <span id="subtotal">0 €</span>
         </div>
         <div class="summary-row">
           <span>Enviament</span>
@@ -67,7 +39,7 @@
         </div>
         <div class="summary-total">
           <span>Total</span>
-          <span>2297 €</span>
+          <span id="total">0 €</span>
         </div>
         <a href="contacte.html" class="btn-primary btn-full">Finalitza la compra</a>
         <a href="smartphones.html" class="continue-link">Continua comprant</a>
@@ -79,5 +51,7 @@
     <div class="footer-line"></div>
     <p>&copy; 2026 NexoPhone · Pàgina de pràctiques</p>
   </footer>
+
+  <script src="../js/cart.js"></script>
 </body>
 </html>

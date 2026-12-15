@@ -10,7 +10,7 @@
   <header class="site-header">
     <div class="top-bar">
       <a href="../index.html" class="brand-logo"><span>Nexo</span>Phone</a>
-      <a href="cistell.html" class="cart-link">Cistell (3)</a>
+      <a href="cistell.html" class="cart-link">Cistell (0)</a>
     </div>
     <nav class="sub-nav" aria-label="Navegació principal">
       <a href="smartphones.html">Smartphones</a>
@@ -24,51 +24,81 @@
 
     <section class="products-grid">
       <article class="product-card">
-        <div class="product-thumb"></div>
+        <div class="product-thumb">
+          <img src="../images/iPhone16.jpg" alt="iPhone 16 128 GB">
+        </div>
         <p class="product-brand">Apple</p>
         <h2 class="product-name">iPhone 16 128 GB</h2>
         <p class="product-price">899 €</p>
-        <a href="cistell.html" class="btn-primary btn-full">Afegeix al cistell</a>
+        <button type="button" class="btn-primary btn-full"
+          onclick="addToCart('iphone16', 'Apple', 'iPhone 16 128 GB', 899)">
+          Afegeix al cistell
+        </button>
       </article>
 
       <article class="product-card">
-        <div class="product-thumb"></div>
+        <div class="product-thumb">
+          <img src="../images/Galaxy S24.jpg" alt="Galaxy S24 256 GB">
+        </div>
         <p class="product-brand">Samsung</p>
         <h2 class="product-name">Galaxy S24 256 GB</h2>
         <p class="product-price">849 €</p>
-        <a href="cistell.html" class="btn-primary btn-full">Afegeix al cistell</a>
+        <button type="button" class="btn-primary btn-full"
+          onclick="addToCart('s24', 'Samsung', 'Galaxy S24 256 GB', 849)">
+          Afegeix al cistell
+        </button>
       </article>
 
       <article class="product-card">
-        <div class="product-thumb"></div>
+        <div class="product-thumb">
+          <img src="../images/14T Pro.jpg" alt="Xiaomi 14T Pro 512 GB">
+        </div>
         <p class="product-brand">Xiaomi</p>
         <h2 class="product-name">14T Pro 512 GB</h2>
         <p class="product-price">649 €</p>
-        <a href="cistell.html" class="btn-primary btn-full">Afegeix al cistell</a>
+        <button type="button" class="btn-primary btn-full"
+          onclick="addToCart('14tpro', 'Xiaomi', '14T Pro 512 GB', 649)">
+          Afegeix al cistell
+        </button>
       </article>
 
       <article class="product-card">
-        <div class="product-thumb"></div>
+        <div class="product-thumb">
+          <img src="../images/Pixel 9.jpg" alt="Pixel 9 128 GB">
+        </div>
         <p class="product-brand">Google</p>
         <h2 class="product-name">Pixel 9 128 GB</h2>
         <p class="product-price">799 €</p>
-        <a href="cistell.html" class="btn-primary btn-full">Afegeix al cistell</a>
+        <button type="button" class="btn-primary btn-full"
+          onclick="addToCart('pixel9', 'Google', 'Pixel 9 128 GB', 799)">
+          Afegeix al cistell
+        </button>
       </article>
 
       <article class="product-card">
-        <div class="product-thumb"></div>
+        <div class="product-thumb">
+          <img src="../images/Galaxy A55.jpg" alt="Galaxy A55 128 GB">
+        </div>
         <p class="product-brand">Samsung</p>
         <h2 class="product-name">Galaxy A55 128 GB</h2>
         <p class="product-price">399 €</p>
-        <a href="cistell.html" class="btn-primary btn-full">Afegeix al cistell</a>
+        <button type="button" class="btn-primary btn-full"
+          onclick="addToCart('a55', 'Samsung', 'Galaxy A55 128 GB', 399)">
+          Afegeix al cistell
+        </button>
       </article>
 
       <article class="product-card">
-        <div class="product-thumb"></div>
+        <div class="product-thumb">
+          <img src="../images/iPhone 15.jpg" alt="iPhone 15 128 GB">
+        </div>
         <p class="product-brand">Apple</p>
         <h2 class="product-name">iPhone 15 128 GB</h2>
         <p class="product-price">749 €</p>
-        <a href="cistell.html" class="btn-primary btn-full">Afegeix al cistell</a>
+        <button type="button" class="btn-primary btn-full"
+          onclick="addToCart('iphone15', 'Apple', 'iPhone 15 128 GB', 749)">
+          Afegeix al cistell
+        </button>
       </article>
     </section>
   </main>
@@ -77,5 +107,7 @@
     <div class="footer-line"></div>
     <p>&copy; 2026 NexoPhone · Pàgina de pràctiques</p>
   </footer>
+
+  <script src="../js/cart.js"></script>
 </body>
 </html>

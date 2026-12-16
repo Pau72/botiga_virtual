@@ -108,7 +108,6 @@ a {
   margin-bottom: 24px;
 }
 
-/* index.html */
 .hero-banner {
   background: linear-gradient(135deg, #1a2332 0%, #121820 100%);
   color: #ffffff;
@@ -411,7 +410,6 @@ a {
   color: var(--accent);
 }
 
-/* contacte.html */
 .contact-wrapper {
   max-width: 540px;
   margin: 0 auto;
